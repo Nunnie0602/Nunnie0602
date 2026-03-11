@@ -140,8 +140,8 @@ nydia9662@outlook.com
 
 ## GitHub Stats
 
-![GitHub stats](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=Nunnie0602&show_icons=true)
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=Nunnie0602&show_icons=true)
 
-![Top Languages](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=Nunnie0602&layout=compact)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Nunnie0602&layout=compact)
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=Nunnie0602)
