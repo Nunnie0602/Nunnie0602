@@ -1,140 +1,94 @@
-# Hi, I'm Nydia
-
-Aspiring **Backend Engineer** focused on building practical backend systems and structured applications.
-
-I enjoy turning ideas into real systems and designing backend architectures that solve real-world problems.
-
-Building projects with **Python, Flask, and data-driven workflows**.
-
----
-
+# Hi, I'm Nydia🐇
 ## About Me
 
-- Aspiring Backend Engineer
-- Interested in backend architecture and system design
-- Based in Taiwan
+**Backend Engineer** focused on building high-efficiency APIs, logic-driven systems, and scalable data pipelines.
 
-Currently building projects that combine **backend development, data processing, and practical automation**.
+With **3.5 years of experience in the semiconductor industry**, I have developed a strong foundation in **requirement analysis, cross-functional collaboration, and process optimization**. 
+
+Today, I translate that same structured thinking and strict variable control into backend engineering—bridging complex business needs with robust technical solutions.
 
 ---
 
-## Tech Stack
+## Core Tech Stack
 
-### Backend
-- Python
-- Flask
-- RESTful API design
+### Backend & Core
+- **Languages:** Python
+- **Frameworks:** Flask, FastAPI
+- **Architecture:** RESTful API Design, Asynchronous Task Execution, Event-driven workflows
 
-### Data Processing
-- Pandas
+### Data & Databases
+- **Databases:** Supabase (PostgreSQL), Qdrant (Vector DB)
+- **Data Pipelines:** Pandas, Requests, BeautifulSoup, Selenium
 
-### Database
-- Supabase
+### AI Integration & Orchestration
+- **Frameworks:** LangChain, CrewAI (Multi-Agent Workflows)
+- **Models & Systems:** OpenAI GPT, RAG (Retrieval-Augmented Generation)
 
-### Tools
-- Docker
-- Git
+### Tools & DevOps
+- Docker, Git / GitHub, Linux (Ubuntu environment)
 
-### AI Tools
-- OpenAI
-- LangChain
+---
+
+## Technical Writing & Insights
+
+I actively document my system design thinking, cost optimization strategies, and backend architectures on Medium to share insights with the developer community.
+
+- **[Agent 成本的失控？如何分配 Token 並提高投資報酬率](https://medium.com/@nydia9662_84615/agent-%E6%88%90%E6%9C%AC%E7%9A%84%E5%A4%B1%E6%8E%A7-%E5%A6%82%E4%BD%95%E5%88%86%E9%85%8D-token%E4%B8%A6%E6%8F%90%E9%AB%98%E6%8A%95%E8%B3%87%E5%A0%B1%E9%85%AC%E7%8E%87-930322d1da9e)**  
+  *An in-depth analysis of financial variable control in Multi-Agent workflows, focusing on Token budget allocation and optimizing ROI for LLM infrastructure.*
+  
+- **[從需求到架構：7 天內完成 AI SEO Content Publishing Pipeline](https://medium.com/@nydia9662_84615/%E5%BE%9E%E9%9C%80%E6%B1%82%E5%88%B0%E6%9E%B6%E6%A7%8B-7-%E5%A4%A9%E5%85%A7%E5%AE%8C%E6%88%90-ai-seo-content-publishing-pipeline-926f00e77d54)**  
+  *A case study on translating high-level requirements into a robust automated pipeline, demonstrating agile system design and fast technical execution.*
 
 ---
 
 ## Featured Projects
+### CareerPilot — AI-Driven Career Navigation Platform
+A system designed to help users aggregate job market data, evaluate personal skill gaps, and optimize resumes through automated workflows.
 
-### NearbyLibrary
+*   **AI Integration & RAG:** Utilizing LangChain and CrewAI to coordinate multi-agent logic, integrating a RAG system to fetch relevant career benchmarks and provide data-driven resume feedback.
+*   **Data Pipeline & Matching:** Built automated data collection scripts using Selenium and BeautifulSoup to scrape market requirements, filtering structured data into Supabase and leveraging Qdrant for semantic skill matching.
+*   **Asynchronous Processing:** Implemented asynchronous task queuing to handle time-consuming LLM and scraping workflows, ensuring the main Flask API remains responsive.
 
-Python Flask web application that helps researchers quickly find the **nearest library with available books**.
+**My Contributions:**
+- Designed the relational database schema and optimized query performance.
+- Developed modular Flask RESTful API services and integrated asynchronous worker execution.
+- Built Python-based data collection and cleaning pipelines for external market sources.
+- Collaborated on frontend-backend API integration and conducted full-flow integration testing to ensure data consistency.
 
-The system integrates Taiwan's national bibliographic catalog and aggregates search results by library, making repeated research queries easier to analyze.
+**Tech Stack:** Python · Flask · Supabase · Qdrant · CrewAI · LangChain · React · TypeScript· Docker
 
-**Key ideas**
-- Integrates Taiwan Union Catalog
-- Aggregates search results by library
-- Supports repeated search workflows for research
-
-**Tech Stack**
-
-Python · Flask · Supabase · REST API
-
-Repository  
-https://github.com/Nunnie0602/NearbyLibrary
+[View Repository](https://github.com/slen516-afk/Career-Pilot/tree/main)
 
 ---
+### AI-SEO Content Publishing Pipeline
+A structured automated content pipeline that takes user-defined keywords, processes them through formatted LLM prompts, and handles automated publishing to WordPress via APIs.
 
-### CareerPilot
+*   **Input & Output Handling:** Implemented independent Validation and Sanitizer Services to check input payloads and clean LLM responses, ensuring safe HTML formatting before publishing.
+*   **Fault Tolerance Layer:** Programmed a custom Retry Policy with backoff mechanisms to gracefully handle transient network errors or LLM API rate limits.
+*   **API Orchestration:** Connected a multi-step service layer (`llm_service, prompt_service`, `wordpress_service`) into a single endpoint for deterministic, end-to-end task execution.  
 
-Career navigation platform designed to support **data-driven job searching and skill development**.
+**My Contributions:**
+- Built the core Flask backend services with modular architecture, strict data models (`schemas.py`), and decoupled route handling.
+- Designed and implemented the resilient error handling system (`retry_policy.py`) to manage transient network failures during long-running generative tasks.
+- Parsed and normalized raw string outputs into predictable, valid structures suited for CMS ingestion.
+- Configured multi-service local environments using Docker for streamlined testing.
 
-The system integrates data collection, backend services, and AI-assisted analysis to help users evaluate skills, identify gaps, and optimize job applications.
-
-The platform aims to reduce job application preparation time and support continuous career growth.
-
-**Core capabilities**
-
-- competency assessment
-- skill gap analysis
-- skill development suggestions
-- job matching
-- resume optimization
-
-**Architecture Overview**
-
-**Data Collection & Processing**
-
-- Requests / BeautifulSoup / Selenium
-- Python data cleaning pipeline
-- Pandas for structured data processing
-
-**Frontend**
-
-- React
-- TypeScript
-- Vite
-- TailwindCSS
-- Shadcn/UI
-
-**Backend**
-
-- Python
-- Flask REST API
-- asynchronous task handling
-
-**Database**
-
-- Supabase (relational database)
-- Qdrant (vector similarity search)
-
-**AI Integration**
-
-- CrewAI multi-agent workflow
-- LangChain orchestration
-- OpenAI GPT
-- RAG-based retrieval system
-
-Repository  
-https://github.com/Nunnie0602/AIPET1_career_pilot
+**Tech Stack:** Python · Flask · OpenAI API · WordPress REST API · Docker · React (Vite)
+[View Repository](https://github.com/Nunnie0602/ai-seo-publishing-pipeline)
 
 ---
-
-## Currently Learning
-
-- Backend system architecture
-- Scalable API design
-- Database design
-- Data processing pipelines
-- Production-ready backend practices
-
+## Professional Philosophy & Current Focus
+Coming from a background that values high-density communication and precise structural logic, I view backend engineering as the ultimate domain for system optimization and maintainability.
+### Current Focus:
+- Production-ready system design & architectural patterns
+- Deep performance optimization for relational databases
+- Distributed task queues and caching patterns (Celery, Redis)
 ---
 
-## Contact
-
-LinkedIn  
-www.linkedin.com/in/nydia-c-b75456222
-
-Email  
-nydia9662@outlook.com
+## Connect with Me
+- **LinkedIn:** [Nydia C.](https://www.linkedin.com/in/nydia-c-b75456222)
+- **Medium:** [@nydia9662_84615](https://medium.com/@nydia9662_84615)
+- **Email:** nydia9662@gmail.com
 
 ---
 
