@@ -1,0 +1,48 @@
+# 每週重畫三張統計圖，存到 stats 分支。main 分支不會有機器人的 commit。
+name: Update stats
+
+on:
+  schedule:
+    - cron: "0 19 * * 0" # 台灣時間每週一 03:00
+  workflow_dispatch: # 也可以在 Actions 頁面手動執行
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Stats card
+        uses: stats-organization/github-readme-stats-action@v2.1.1
+        with:
+          card: stats
+          options: username=Nunnie0602&show_icons=true
+          path: profile/stats.svg
+          fail_on_error: "true" # 抓不到資料就停，保留上週的圖
+
+      - name: Languages card
+        uses: stats-organization/github-readme-stats-action@v2.1.1
+        with:
+          card: top-langs
+          options: username=Nunnie0602&layout=compact
+          path: profile/langs.svg
+          fail_on_error: "true"
+
+      - name: Streak card
+        uses: DenverCoder1/github-readme-streak-stats@v1.8.2
+        with:
+          options: user=Nunnie0602
+          path: profile/streak.svg
+
+      - name: Save to stats branch
+        working-directory: profile
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git init -q -b stats
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add stats.svg langs.svg streak.svg
+          git commit -qm "Update stats"
+          git push -qf "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" stats
