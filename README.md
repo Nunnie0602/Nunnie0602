@@ -16,7 +16,10 @@ AI agents amplify whatever goes in, good or bad, so requirements, trade-offs and
 
 ## Writing
 
+- [「做完了」](https://medium.com/@nydia9662_84615/%E5%81%9A%E5%AE%8C%E4%BA%86-6e0dc1f081a5) (in Mandarin)
+  What "done" means when work changes hands, and how AI agents can show proof of it.
 - [AI 讓開始變便宜了，完成卻沒有](https://medium.com/@nydia9662_84615/ai-%E8%AE%93%E9%96%8B%E5%A7%8B%E8%AE%8A%E4%BE%BF%E5%AE%9C%E4%BA%86-%E5%AE%8C%E6%88%90%E5%8D%BB%E6%B2%92%E6%9C%89-3d176bc985c0) (in Mandarin)
+  AI makes starting cheaper, but finishing still takes judgment.
 
 ## Tools
 
